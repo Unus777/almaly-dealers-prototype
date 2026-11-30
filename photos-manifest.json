@@ -858,6 +858,7 @@
     669,
     838
    ],
+   "sha": "e1ad8e53c41b6b500f2340de5ef0247e32cd6299",
    "src": "05.jpg"
   },
   "face": {
@@ -877,6 +878,7 @@
     637,
     637
    ],
+   "sha": "9d434d7a22bc13d6e6e1f3a0f52a36b02b44db8a",
    "src": "01.jpg",
    "tile": "img2/VHF600849/tile.jpg"
   },
@@ -906,6 +908,7 @@
     669,
     838
    ],
+   "sha": "4d1cd6e3579df44ad901ae803a2f39db3d5731ef",
    "src": "05.jpg"
   },
   "face": {
@@ -925,6 +928,7 @@
     600,
     600
    ],
+   "sha": "323f2af9fc07b17a84219eccea3cde42c4ff26ed",
    "src": "01.jpg",
    "tile": "img2/VHF600850/tile.jpg"
   },
@@ -1049,6 +1053,7 @@
     1092,
     1363
    ],
+   "sha": "5baa4b2403686e4b4a16a1c2ed8b5a38821136dc",
    "src": "08.jpg"
   },
   "face": {
@@ -1068,6 +1073,7 @@
     706,
     1305
    ],
+   "sha": "3be265a6dd78adaebb710f7ec188187a2d2c17aa",
    "src": "09.jpg",
    "tile": "img2/VHF612114/tile.jpg"
   },
@@ -1162,6 +1168,7 @@
     640,
     803
    ],
+   "sha": "d1e8fa85bee06525cde4b20dcda3a86ed33182bc",
    "src": "17.jpg"
   },
   "face": {
@@ -1181,6 +1188,7 @@
     868,
     868
    ],
+   "sha": "8e95bdf992e745f1f92a35977937e75c35b3ce9a",
    "src": "06.jpg",
    "tile": "img2/VHF612133/tile.jpg"
   },
@@ -1219,6 +1227,7 @@
     1092,
     1363
    ],
+   "sha": "b097ad4dcac6e38ba5000c760cd347b48bdd2adb",
    "src": "07.jpg"
   },
   "face": {
@@ -1238,6 +1247,7 @@
     690,
     1328
    ],
+   "sha": "558ae313c5991efbeebc525ae7b1e7b671eac31e",
    "src": "08.jpg",
    "tile": "img2/VHF612135/tile.jpg"
   },
@@ -1267,6 +1277,7 @@
     1092,
     1363
    ],
+   "sha": "b81f420be9fcb991fbc9ae7d119421fee9482897",
    "src": "03.jpg"
   },
   "face": {
@@ -1286,6 +1297,7 @@
     641,
     1264
    ],
+   "sha": "744e4658d178bb88f28aa8ed72c46aca0137a8f7",
    "src": "04.jpg",
    "tile": "img2/VHF612158/tile.jpg"
   },
@@ -1709,6 +1721,7 @@
     1092,
     1363
    ],
+   "sha": "c9182b95266d1f5226c73cb12ccef7a7c0d2ad72",
    "src": "07.jpg"
   },
   "face": {
@@ -1728,6 +1741,7 @@
     600,
     600
    ],
+   "sha": "86733751b0205352f325be576c616178cbb16ac0",
    "src": "06.jpg",
    "tile": "img2/VHF612857/tile.jpg"
   },
