@@ -858,6 +858,7 @@
     669,
     838
    ],
+   "sha": "f9cbb71a3bd8947126c95ec527d4f741e2a03174",
    "src": "05.jpg"
   },
   "face": {
@@ -877,6 +878,7 @@
     637,
     637
    ],
+   "sha": "8e89ca1d1e07e9535ad97f101bf7fadca5e105f4",
    "src": "01.jpg",
    "tile": "img2/VHF600849/tile.jpg"
   },
@@ -1769,6 +1771,7 @@
     693,
     868
    ],
+   "sha": "6ef24aba7e8e32e3f004927fa95127c08e824d78",
    "src": "06.jpg"
   },
   "face": {
@@ -1788,6 +1791,7 @@
     571,
     571
    ],
+   "sha": "ba944c5420eab2a572a8f872f5365f19083424bc",
    "src": "01.jpg",
    "tile": "img2/VHFZ600837/tile.jpg"
   },
@@ -2363,6 +2367,7 @@
     947,
     1188
    ],
+   "sha": "412db399ddd4d4a745e6f8b56e2e89fbd759a879",
    "src": "06.jpg"
   },
   "face": {
@@ -2382,6 +2387,7 @@
     637,
     637
    ],
+   "sha": "f5791396cafd50da8bc820ec8af7ca73f2f60bc6",
    "src": "01.jpg",
    "tile": "img2/VHP600274/tile.jpg"
   },
@@ -2937,6 +2943,7 @@
     690,
     864
    ],
+   "sha": "193c4e94ba79d5ead6b5f44c2a3fb85416d7cbae",
    "src": "02.jpg"
   },
   "face": {
@@ -2955,6 +2962,7 @@
     403,
     403
    ],
+   "sha": "5a897273d7fd32748a75edddc8c7255ce5f6528c",
    "src": "01.jpg",
    "tile": "img2/VHP600865/tile.jpg"
   },
@@ -3376,6 +3384,7 @@
     1092,
     1363
    ],
+   "sha": "42175c9768c1ee5e903cc47db38c0f68aef8c9be",
    "src": "07.jpg"
   },
   "face": {
@@ -3395,6 +3404,7 @@
     647,
     1292
    ],
+   "sha": "c2fce0d7934e16f8984ed9251451713210830074",
    "src": "08.jpg",
    "tile": "img2/VHP612441/tile.jpg"
   },
