@@ -3695,6 +3695,7 @@
     1092,
     1363
    ],
+   "sha": "b827f5dcde703d981563c2204f8c84cfb6afe28e",
    "src": "07.jpg"
   },
   "face": {
@@ -3714,6 +3715,7 @@
     694,
     1331
    ],
+   "sha": "a39b4a22fd9c35ff502076c4e6f7853cee748377",
    "src": "08.jpg",
    "tile": "img2/VHR612004/tile.jpg"
   },
